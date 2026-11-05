@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="David, full-stack developer, Angular and Java" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=2">
+  <img src="assets/banner-light.svg?v=2" alt="David, full-stack developer, Angular and Java" width="100%">
 </picture>
 
 I build web applications end to end: Angular and Tailwind on the front, Java with Spring Boot and PostgreSQL on the back. Computer Engineering graduate, currently building Spring Boot APIs, Astro sites and MCP tools for Claude.

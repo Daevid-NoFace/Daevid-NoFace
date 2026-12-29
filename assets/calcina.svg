@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="190" viewBox="0 0 320 190">
+  <title>Illustrative heat propagation in a reinforced concrete beam</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #heated { animation: heat 7s ease-in-out infinite alternate; }
+      @keyframes heat { from { opacity: .08; } to { opacity: 1; } }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sides" x2="50%" spreadMethod="reflect">
+      <stop stop-color="#ffb12b"/>
+      <stop offset=".16" stop-color="#d84812"/>
+      <stop offset=".46" stop-color="#77302a"/>
+      <stop offset="1" stop-color="#23202c"/>
+    </linearGradient>
+    <linearGradient id="base" x2="0" y2="100%">
+      <stop offset=".52" stop-color="#b83d0e" stop-opacity="0"/>
+      <stop offset=".85" stop-color="#da4712"/>
+      <stop offset=".96" stop-color="#ff7112"/>
+      <stop offset="1" stop-color="#ffca55"/>
+    </linearGradient>
+    <linearGradient id="hotSides" x2="50%" spreadMethod="reflect">
+      <stop stop-color="#ffdb72"/>
+      <stop offset=".28" stop-color="#ff7614"/>
+      <stop offset=".7" stop-color="#c94012"/>
+      <stop offset="1" stop-color="#a73117" stop-opacity=".25"/>
+    </linearGradient>
+    <pattern id="grid" width="7.5" height="7.5" patternUnits="userSpaceOnUse">
+      <path d="M0 7.5V0H7.5" fill="none" stroke="#fff" stroke-opacity=".25"/>
+    </pattern>
+  </defs>
+  <rect width="320" height="190" rx="4" fill="#828b95" fill-opacity=".09"/>
+  <g transform="translate(100 20)">
+    <rect width="120" height="150" fill="url(#sides)"/>
+    <g id="heated" opacity=".55">
+      <rect width="120" height="150" fill="url(#hotSides)"/>
+      <rect width="120" height="150" fill="url(#base)" transform="translate(0 -105) scale(1 1.7)"/>
+    </g>
+    <rect width="120" height="150" fill="url(#base)"/>
+    <rect width="120" height="150" fill="url(#grid)"/>
+    <g fill="#24212c" stroke="#f3e8de" stroke-width=".8">
+      <circle cx="19" cy="20" r="5"/>
+      <circle cx="101" cy="20" r="5"/>
+      <circle cx="19" cy="128" r="5"/>
+      <circle cx="60" cy="128" r="5"/>
+      <circle cx="101" cy="128" r="5"/>
+    </g>
+  </g>
+</svg>
